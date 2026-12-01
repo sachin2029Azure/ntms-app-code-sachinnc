@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTMS Training Institute</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #2563eb);
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            color: #1e293b;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #0f172a;
+        }
+
+        .info {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .info p {
+            margin: 10px 0;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to NTMS Training Institute 🎓</h1>
+
+        <h2>Azure App Service LAB</h2>
+
+        <p>
+            Congratulations! Your web application is running successfully
+            on Microsoft Azure App Service.
+        </p>
+
+        <div class="info">
+            <p>
+                <strong>App Service Name:</strong>
+                <span id="appName">Loading...</span>
+            </p>
+
+            <p>
+                <strong>Hosting Platform:</strong>
+                Microsoft Azure
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>Learn Cloud | DevOps | Infrastructure as Code (Iac) | AI</p>
+            <p>NTMS Training Institute demo</p>
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById("appName").textContent =
+            window.location.hostname;
+    </script>
+
+</body>
+</html>
